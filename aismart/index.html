@@ -957,9 +957,10 @@ body{display:flex;flex-direction:column;height:100vh;height:100dvh}
 .who-ic{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:#fff;box-shadow:0 6px 14px -8px rgba(25,40,80,.3)}
 .who-ic img{width:34px;height:34px;filter:drop-shadow(0 4px 6px rgba(20,30,60,.16));transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .who-c:hover .who-ic img{transform:scale(1.1)}
-.who-t{margin:0;font-size:18px;font-weight:500;line-height:1.45;color:var(--grey);letter-spacing:-.02em}
-.who-t b{font-weight:700;color:var(--ink)}
-.who-t .who-sub{font-size:.88em;color:var(--grey-3);white-space:nowrap}
+.who-t{margin:0;font-size:18px;font-weight:500;line-height:1.55;color:var(--ink);letter-spacing:-.02em}
+/* key words: same weight and colour, marked with an underline instead of bold */
+.who-t b{font-weight:inherit;color:inherit;text-decoration:underline;text-decoration-color:#7FB0FF;text-decoration-thickness:2px;text-underline-offset:5px}
+.who-t .who-sub{font-size:.88em;color:inherit;white-space:nowrap}
 .anim .who-c.fx{transform:translateY(24px)}
 .anim .who-c.fx.in{transform:none}
 @media (max-width:900px){
